@@ -84,6 +84,7 @@ Small, one-person, unfinished, and older projects are included because they can 
 - [Material Files](https://github.com/zhanghai/MaterialFiles) - Open-source file manager with Material Design and multiple tabs.
 - [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) - Open-source file manager with tabs and theming.
 - [Ghost Commander](https://github.com/ghostcommander/ghostcommander) - Open-source two-panel file manager with plugin-based network access.
+- [Twig](https://github.com/dev2ex/twig) - Dual-pane Android file manager that unifies local storage, archives, network shares, restic, and Jellyfin/Emby libraries in one tree.
 - [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) - Open-source file manager from the Fossify suite.
 - [AOSP DocumentsUI](https://android.googlesource.com/platform/packages/apps/DocumentsUI/) - Android's system document picker and file-browsing interface; availability and behavior depend on Android build.
 
